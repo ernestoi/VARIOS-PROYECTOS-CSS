@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    background-color: #2a4d65;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 62.5%;
+}
+.container{
+    width: 30rem;
+}
+h1{
+    color: #bfcacd;
+    margin-bottom: 1rem;
+}
+.email{
+    background-color: #fff;
+    overflow: hidden;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+}
+.email input{
+    border: none;
+    font-weight: 700;
+}
+.propiety{
+    width: 30rem;
+    padding: 1.5rem;
+    background-color: #fff;
+}
+.propiety .long{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.propiety .long h3{
+    color: #413c3c;
+    font-size: 1.5rem;
+}
+.propiety .long span{
+    color: #477cbc;
+    font-weight: bold;
+    font-size: 2rem;
+}
+.propiety .details{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    justify-content: center;
+}
+.propiety .details input[type="checkbox"]{
+    border: 1px solid #000;
+}
+.propiety .details input[type="range"]{
+    accent-color: #000;
+}
+.details span input{
+    margin-right: 1rem;
+}
+.details .perso{
+    padding: 1.5rem;
+    background-color: #18171f;
+    color: #828282;
+    border: none;
+    font-weight: 600;
+}
+.details button{
+    padding: 1.5rem;
+    border: none;
+    background-color: #1a5cac;
+    color: #fff;
+    font-weight: 600;
+    text-transform:uppercase;
+}
+
